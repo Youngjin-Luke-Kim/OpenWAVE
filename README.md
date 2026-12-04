@@ -10,7 +10,11 @@ We study design choices ranging from transmitter settings to decoupling capacito
 
 ## OpenWAVE Mission
 
-Our goal is to let students, researchers, and engineers reproduce published SI/PI experiments, inspect the models behind them, and adapt those models to their own package designs.
+Inspired by [OpenROAD](https://theopenroadproject.org/), OpenWAVE promotes open access to tools and expertise for rapid, low-cost signal and power integrity analysis and optimization in advanced IC packages. Our goal is to lower the cost of package design, shorten design cycles, and reduce uncertainty about electrical performance.
+
+OpenWAVE connects forward modeling with gradient-based optimization so designers can predict how a package will perform and use those predictions to guide interconnect design, link tuning, and decoupling capacitor placement.
+
+OpenWAVE also aims to advance engineering education and workforce development through open training materials, hands-on design exercises, and courses that universities worldwide can adopt.
 
 ## Getting Started
 
